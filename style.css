@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+ box-sizing: border-box;
+}
+
+section{
+    display: flex;
+    height: 500px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color:rgb(121, 43, 121);
+    
+
+}
+h1{background-color:plum;
+color: azure;}
+
+
+button {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+  background-color: rgb(161, 7, 161);
+  color: white;
+}
+
+section .dots span{
+    position: absolute;
+    height:20px ;
+    width: 10px;
+    background-color: rgb(229, 218, 218);
+    border-radius: 90%;
+    transform: rotate(calc(var(--i)*(360deg / 15))) translateY(35px);
+    animation: animate 1.5s linear infinite;
+    opacity: 5;
+    animation-delay: calc(var(--i)*0.1s);
+    top: 50%;
+    left: 50%;
+}
+
+
+@keyframes animate { 
+   0%{
+    opacity: 1;
+   }
+   100%{
+    opacity: 0;
+   }
+}
